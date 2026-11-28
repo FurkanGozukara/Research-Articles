@@ -165,14 +165,13 @@
       "title": "Challenges and Possible Severe Legal Consequences of Application Users Identification from CNG-Logs",
       "year": 2021,
       "type": "journal-article",
-      "pdf": "Challenges_And_Possible_Severe_Legal_Consequences_Of_Application_Users_Identification_From_Cng-Logs_Accepted_Manuscript.pdf",
-      "pdf_url": "https://huggingface.co/MonsterMMORPG/ResearchArticles/resolve/main/Challenges_And_Possible_Severe_Legal_Consequences_Of_Application_Users_Identification_From_Cng-Logs_Accepted_Manuscript.pdf",
+      "pdf": "Challenges_And_Possible_Severe_Legal_Consequences_Of_Application_Users_Identification_From_Cng-Logs.pdf",
+      "pdf_url": "https://huggingface.co/MonsterMMORPG/ResearchArticles/resolve/main/Challenges_And_Possible_Severe_Legal_Consequences_Of_Application_Users_Identification_From_Cng-Logs.pdf",
       "doi": "10.1016/j.fsidi.2021.301312",
       "doi_url": "https://doi.org/10.1016/j.fsidi.2021.301312",
       "doi_kind": "publication",
       "doi_status": "registered",
-      "sha256": "9b16e13e85087df68474979b3c960649a65e1a957d3865c88944aa945c0b0959",
-      "note": "The PDF is the accepted manuscript (revision R2, accepted 2021-10-22) with a first-page note citing the published version.",
+      "sha256": "5e818d135c75746a522fe7f3606c0a05d433f6bf03e11df778c722fbe297565e",
       "verification_sources": [
         "https://api.crossref.org/works/10.1016/j.fsidi.2021.301312"
       ]
