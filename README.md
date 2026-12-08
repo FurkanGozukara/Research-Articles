@@ -15,7 +15,7 @@ A curated collection of research articles, a book chapter, conference materials,
 - The IMSEC presentation/proceedings abstract and its related journal special-issue full paper are indexed separately for the same study.
 - **Full 2026 edited book** plus the separately downloadable 34-page chapter
 - **13 distinct DOI records:** 10 journal-article DOIs, 1 proceedings-book DOI, and 2 ResearchGate thesis DOIs
-- **2 conference collections** with event-specific folders for papers, proceedings, certificates, programs, and participant records
+- **3 conference collections** with event-specific folders for papers, proceedings, certificates, programs, and participant records
 - Core themes: **product search**, **record linkage**, **focused web crawling**, **sentiment analysis**, **computer vision**, **generative AI**, **cyber forensics**, and **human-computer interaction**
 - Includes both **method papers** and **full-system theses** that connect crawling, normalization, matching, ranking, and evaluation
 
@@ -66,6 +66,7 @@ A curated collection of research articles, a book chapter, conference materials,
 | 2026 | Istanbul Congress session program | [PDF](https://huggingface.co/MonsterMMORPG/ResearchArticles/resolve/main/conferences/2026-Istanbul-Congress/2026-Istanbul-Congress-Session-Program.pdf) | Session program | Bishkek property-price presentation | Not applicable |
 | 2026 | Istanbul Congress opening program | [PDF](https://huggingface.co/MonsterMMORPG/ResearchArticles/resolve/main/conferences/2026-Istanbul-Congress/2026-Istanbul-Congress-Opening-Program.pdf) | Opening program | Istanbul Congress 2026 | Not applicable |
 | 2026 | Istanbul Congress Türkiye participant list | [XLSX](https://huggingface.co/MonsterMMORPG/ResearchArticles/resolve/main/conferences/2026-Istanbul-Congress/2026-Istanbul-Congress-Turkiye-Participants.xlsx) | Participant list | Istanbul Congress 2026 | Not applicable |
+| 2026 | 12th International Student Symposium paper-presentation certificate - Furkan Gözükara | [PDF](https://huggingface.co/MonsterMMORPG/ResearchArticles/resolve/main/conferences/2026-International-Student-Symposium/2026-International-Student-Symposium-Certificate-Furkan-Gozukara-Paper-Presentation.pdf) | Certificate | 12th International Student Symposium presentation | Not applicable |
 
 ## DOI Verification
 
@@ -83,6 +84,16 @@ The [machine-readable publication and DOI list](publication_dois.json) records e
 ## Conference Materials
 
 Conference records are grouped by event so related papers, proceedings, certificates, programs, and participant records stay together.
+
+### 2026 - 12th International Student Symposium
+
+**Event:** 12th International Student Symposium (12. Uluslararası Öğrenci Sempozyumu), theme "Teknoloji, İnovasyon, Gelecek", Fatih Sultan Mehmet Vakıf University Haliç Campus, Istanbul, Türkiye, November 28, 2026
+
+**Organizers:** Uluslararası Öğrenci Dernekleri Federasyonu (UDEF) and İslam Ülkeleri Akademisyenler ve Yazarlar Birliği (AYBİR); host: Fatih Sultan Mehmet Vakıf University; supporter: İnsani ve Sosyal Araştırmalar Merkezi (İNSAMER)
+
+**Record:** Certificate of paper presentation (*Bildiri Sunum Belgesi*) issued to Furkan Gözükara and signed by the UDEF President
+
+- [Paper-presentation certificate](https://huggingface.co/MonsterMMORPG/ResearchArticles/resolve/main/conferences/2026-International-Student-Symposium/2026-International-Student-Symposium-Certificate-Furkan-Gozukara-Paper-Presentation.pdf)
 
 ### 2026 - 26th International Istanbul Scientific Research Congress
 

@@ -449,7 +449,21 @@
       "doi_status": "not_applicable",
       "related_material": "Istanbul Congress 2026",
       "sha256": "e594278bf193b0e0078a3054718787f129b36e80f0e176978cb00b5bfd940e95"
+    },
+    {
+      "id": "student_symposium_2026_certificate",
+      "title": "12th International Student Symposium paper-presentation certificate - Furkan Gözükara",
+      "year": 2026,
+      "type": "certificate",
+      "file": "conferences/2026-International-Student-Symposium/2026-International-Student-Symposium-Certificate-Furkan-Gozukara-Paper-Presentation.pdf",
+      "file_url": "https://huggingface.co/MonsterMMORPG/ResearchArticles/resolve/main/conferences/2026-International-Student-Symposium/2026-International-Student-Symposium-Certificate-Furkan-Gozukara-Paper-Presentation.pdf",
+      "doi": null,
+      "doi_url": null,
+      "doi_kind": null,
+      "doi_status": "not_applicable",
+      "related_material": "12th International Student Symposium presentation",
+      "sha256": "0df486b52881e4e3bde142d55565a9e9d396dcfd51d9d3b8a0be8c9dad62093c"
     }
   ],
-  "updated_on": "2026-10-28"
+  "updated_on": "2026-12-08"
 }
