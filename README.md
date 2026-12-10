@@ -15,7 +15,7 @@ A curated collection of research articles, a book chapter, conference materials,
 - The IMSEC presentation/proceedings abstract and its related journal special-issue full paper are indexed separately for the same study.
 - **Full 2026 edited book** plus the separately downloadable 34-page chapter
 - **13 distinct DOI records:** 10 journal-article DOIs, 1 proceedings-book DOI, and 2 ResearchGate thesis DOIs
-- **3 conference collections** with event-specific folders for papers, proceedings, certificates, programs, and participant records
+- **4 conference and event collections** with event-specific folders for papers, proceedings, certificates, programs, participant records, and poster photos
 - Core themes: **product search**, **record linkage**, **focused web crawling**, **sentiment analysis**, **computer vision**, **generative AI**, **cyber forensics**, and **human-computer interaction**
 - Includes both **method papers** and **full-system theses** that connect crawling, normalization, matching, ranking, and evaluation
 
@@ -67,6 +67,7 @@ A curated collection of research articles, a book chapter, conference materials,
 | 2026 | Istanbul Congress opening program | [PDF](https://huggingface.co/MonsterMMORPG/ResearchArticles/resolve/main/conferences/2026-Istanbul-Congress/2026-Istanbul-Congress-Opening-Program.pdf) | Opening program | Istanbul Congress 2026 | Not applicable |
 | 2026 | Istanbul Congress Türkiye participant list | [XLSX](https://huggingface.co/MonsterMMORPG/ResearchArticles/resolve/main/conferences/2026-Istanbul-Congress/2026-Istanbul-Congress-Turkiye-Participants.xlsx) | Participant list | Istanbul Congress 2026 | Not applicable |
 | 2026 | 12th International Student Symposium paper-presentation certificate - Furkan Gözükara | [PDF](https://huggingface.co/MonsterMMORPG/ResearchArticles/resolve/main/conferences/2026-International-Student-Symposium/2026-International-Student-Symposium-Certificate-Furkan-Gozukara-Paper-Presentation.pdf) | Certificate | 12th International Student Symposium presentation | Not applicable |
+| 2026 | GAZİ AI TECH 2026 finalist poster photo - AI-TECH-169-1 | [JPG](https://huggingface.co/MonsterMMORPG/ResearchArticles/resolve/main/conferences/2026-Gazi-AI-Tech/2026-Gazi-AI-Tech-Finalist-Poster-Photo-GTIP-Recommendation-Customs-Inconsistency.jpg) | Poster photo | GAZİ AI TECH 2026 finalist project idea AI-TECH-169-1, advised by Furkan Gözükara | Not applicable |
 
 ## DOI Verification
 
@@ -83,7 +84,19 @@ The [machine-readable publication and DOI list](publication_dois.json) records e
 
 ## Conference Materials
 
-Conference records are grouped by event so related papers, proceedings, certificates, programs, and participant records stay together.
+Conference and event records are grouped by event so related papers, proceedings, certificates, programs, participant records, and poster photos stay together.
+
+### 2026 - GAZİ AI TECH 2026 Artificial Intelligence Festival and Project Idea Competition
+
+**Event:** GAZİ AI TECH 2026 Yapay Zekâ Festivali ve Proje Fikri Yarışması, theme "100. Yıla 100 Yapay Zekâ Proje Fikri", Gazi University Rectorate, Beşevler, Ankara, Türkiye, December 4, 2026
+
+**Organizer:** Gazi University Artificial Intelligence Center (Gazi Üniversitesi Yapay Zekâ Araştırma ve Uygulama Merkezi)
+
+**Finalist project idea:** *Türkçe Eşya Tanımlarından Gerekçeli GTİP Önerisi ve Gümrük Beyannamesi Tutarsızlık Tespiti* (idea no. AI-TECH-169-1), by Rawan Mokhtar Ahmed Abdelaziz, Mersin University, Department of Computer Engineering; advisor: Furkan Gözükara. Listed among the 100 finalists on the [official finalist list](https://aitech.gazi.edu.tr/finalist-listesi.html).
+
+**Record:** Photo of the finalist poster at the finalist exhibition in the Gazi University Rectorate, December 4, 2026
+
+- [Finalist poster photo](https://huggingface.co/MonsterMMORPG/ResearchArticles/resolve/main/conferences/2026-Gazi-AI-Tech/2026-Gazi-AI-Tech-Finalist-Poster-Photo-GTIP-Recommendation-Customs-Inconsistency.jpg)
 
 ### 2026 - 12th International Student Symposium
 

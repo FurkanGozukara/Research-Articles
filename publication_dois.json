@@ -463,7 +463,21 @@
       "doi_status": "not_applicable",
       "related_material": "12th International Student Symposium presentation",
       "sha256": "0df486b52881e4e3bde142d55565a9e9d396dcfd51d9d3b8a0be8c9dad62093c"
+    },
+    {
+      "id": "gazi_ai_tech_2026_poster_photo",
+      "title": "GAZİ AI TECH 2026 finalist poster photo - AI-TECH-169-1",
+      "year": 2026,
+      "type": "poster-photo",
+      "file": "conferences/2026-Gazi-AI-Tech/2026-Gazi-AI-Tech-Finalist-Poster-Photo-GTIP-Recommendation-Customs-Inconsistency.jpg",
+      "file_url": "https://huggingface.co/MonsterMMORPG/ResearchArticles/resolve/main/conferences/2026-Gazi-AI-Tech/2026-Gazi-AI-Tech-Finalist-Poster-Photo-GTIP-Recommendation-Customs-Inconsistency.jpg",
+      "doi": null,
+      "doi_url": null,
+      "doi_kind": null,
+      "doi_status": "not_applicable",
+      "related_material": "GAZİ AI TECH 2026 finalist project idea AI-TECH-169-1, advised by Furkan Gözükara",
+      "sha256": "4f26033ebd65f900c397ea62a52c7edf11fb26b576b2c3409452eabc462ebca2"
     }
   ],
-  "updated_on": "2026-12-08"
+  "updated_on": "2026-12-10"
 }
