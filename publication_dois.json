@@ -465,6 +465,20 @@
       "sha256": "0df486b52881e4e3bde142d55565a9e9d396dcfd51d9d3b8a0be8c9dad62093c"
     },
     {
+      "id": "gazi_ai_tech_2026_poster_pdf",
+      "title": "GAZİ AI TECH 2026 finalist poster (A1 PDF) - AI-TECH-169-1",
+      "year": 2026,
+      "type": "poster",
+      "file": "conferences/2026-Gazi-AI-Tech/2026-Gazi-AI-Tech-Finalist-Poster-A1-GTIP-Recommendation-Customs-Inconsistency.pdf",
+      "file_url": "https://huggingface.co/MonsterMMORPG/ResearchArticles/resolve/main/conferences/2026-Gazi-AI-Tech/2026-Gazi-AI-Tech-Finalist-Poster-A1-GTIP-Recommendation-Customs-Inconsistency.pdf",
+      "doi": null,
+      "doi_url": null,
+      "doi_kind": null,
+      "doi_status": "not_applicable",
+      "related_material": "GAZİ AI TECH 2026 finalist project idea AI-TECH-169-1, advised by Furkan Gözükara",
+      "sha256": "85df7fada5f5b9616080ffb42e85882f5e34f565e13977e90c222cf606042d92"
+    },
+    {
       "id": "gazi_ai_tech_2026_poster_photo",
       "title": "GAZİ AI TECH 2026 finalist poster photo - AI-TECH-169-1",
       "year": 2026,
