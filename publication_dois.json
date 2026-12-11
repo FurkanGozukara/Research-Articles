@@ -491,7 +491,21 @@
       "doi_status": "not_applicable",
       "related_material": "GAZİ AI TECH 2026 finalist project idea AI-TECH-169-1, advised by Furkan Gözükara",
       "sha256": "4f26033ebd65f900c397ea62a52c7edf11fb26b576b2c3409452eabc462ebca2"
+    },
+    {
+      "id": "gazi_ai_tech_2026_panel_certificate",
+      "title": "GAZİ AI TECH 2026 panel participation certificate - Rawan Mokhtar Ahmed Abdelaziz",
+      "year": 2026,
+      "type": "certificate",
+      "file": "conferences/2026-Gazi-AI-Tech/2026-Gazi-AI-Tech-Certificate-Rawan-Abdelaziz-Panel-Participation.jpg",
+      "file_url": "https://huggingface.co/MonsterMMORPG/ResearchArticles/resolve/main/conferences/2026-Gazi-AI-Tech/2026-Gazi-AI-Tech-Certificate-Rawan-Abdelaziz-Panel-Participation.jpg",
+      "doi": null,
+      "doi_url": null,
+      "doi_kind": null,
+      "doi_status": "not_applicable",
+      "related_material": "GAZİ AI TECH 2026 panel attended by the student of finalist project idea AI-TECH-169-1, advised by Furkan Gözükara",
+      "sha256": "eb3c50ed58994dbab598525bdb72c7a956f14d019a4c0dea07b2cff2f284c502"
     }
   ],
-  "updated_on": "2026-12-10"
+  "updated_on": "2026-12-11"
 }

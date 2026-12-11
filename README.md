@@ -69,6 +69,7 @@ A curated collection of research articles, a book chapter, conference materials,
 | 2026 | 12th International Student Symposium paper-presentation certificate - Furkan Gözükara | [PDF](https://huggingface.co/MonsterMMORPG/ResearchArticles/resolve/main/conferences/2026-International-Student-Symposium/2026-International-Student-Symposium-Certificate-Furkan-Gozukara-Paper-Presentation.pdf) | Certificate | 12th International Student Symposium presentation | Not applicable |
 | 2026 | GAZİ AI TECH 2026 finalist poster (A1 PDF) - AI-TECH-169-1 | [PDF](https://huggingface.co/MonsterMMORPG/ResearchArticles/resolve/main/conferences/2026-Gazi-AI-Tech/2026-Gazi-AI-Tech-Finalist-Poster-A1-GTIP-Recommendation-Customs-Inconsistency.pdf) | Poster | GAZİ AI TECH 2026 finalist project idea AI-TECH-169-1, advised by Furkan Gözükara | Not applicable |
 | 2026 | GAZİ AI TECH 2026 finalist poster photo - AI-TECH-169-1 | [JPG](https://huggingface.co/MonsterMMORPG/ResearchArticles/resolve/main/conferences/2026-Gazi-AI-Tech/2026-Gazi-AI-Tech-Finalist-Poster-Photo-GTIP-Recommendation-Customs-Inconsistency.jpg) | Poster photo | GAZİ AI TECH 2026 finalist project idea AI-TECH-169-1, advised by Furkan Gözükara | Not applicable |
+| 2026 | GAZİ AI TECH 2026 panel participation certificate - Rawan Mokhtar Ahmed Abdelaziz | [JPG](https://huggingface.co/MonsterMMORPG/ResearchArticles/resolve/main/conferences/2026-Gazi-AI-Tech/2026-Gazi-AI-Tech-Certificate-Rawan-Abdelaziz-Panel-Participation.jpg) | Certificate | GAZİ AI TECH 2026 panel attended by the student of finalist project idea AI-TECH-169-1, advised by Furkan Gözükara | Not applicable |
 
 ## DOI Verification
 
@@ -95,10 +96,11 @@ Conference and event records are grouped by event so related papers, proceedings
 
 **Finalist project idea:** *Türkçe Eşya Tanımlarından Gerekçeli GTİP Önerisi ve Gümrük Beyannamesi Tutarsızlık Tespiti* (idea no. AI-TECH-169-1), by Rawan Mokhtar Ahmed Abdelaziz, Mersin University, Department of Computer Engineering; advisor: Furkan Gözükara. Listed among the 100 finalists on the [official finalist list](https://aitech.gazi.edu.tr/finalist-listesi.html).
 
-**Records:** Digital A1 poster (1-page PDF) and a photo of the printed poster at the finalist exhibition in the Gazi University Rectorate, December 4, 2026
+**Records:** Digital A1 poster (1-page PDF), a photo of the printed poster at the finalist exhibition in the Gazi University Rectorate, and a photo of the participation certificate (*Katılım Sertifikası*) issued to Rawan Mokhtar Ahmed Abdelaziz for the festival panel *Yapay Zekâ Çağında Geleceğin Yetkinlikleri ve Kariyer Fırsatları* ([festival program](https://aitech.gazi.edu.tr/program.html), 13.30-15.00), signed by the center director Prof. Dr. M. Ali Akcayol; December 4, 2026
 
 - [Finalist poster (A1 PDF)](https://huggingface.co/MonsterMMORPG/ResearchArticles/resolve/main/conferences/2026-Gazi-AI-Tech/2026-Gazi-AI-Tech-Finalist-Poster-A1-GTIP-Recommendation-Customs-Inconsistency.pdf)
 - [Finalist poster photo](https://huggingface.co/MonsterMMORPG/ResearchArticles/resolve/main/conferences/2026-Gazi-AI-Tech/2026-Gazi-AI-Tech-Finalist-Poster-Photo-GTIP-Recommendation-Customs-Inconsistency.jpg)
+- [Panel participation certificate photo](https://huggingface.co/MonsterMMORPG/ResearchArticles/resolve/main/conferences/2026-Gazi-AI-Tech/2026-Gazi-AI-Tech-Certificate-Rawan-Abdelaziz-Panel-Participation.jpg)
 
 ### 2026 - 12th International Student Symposium
 
