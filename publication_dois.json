@@ -42,7 +42,7 @@
       "doi_status": "not-confirmed-for-replacement-book",
       "sha256": "8683f16a10e3acedfe0922bf748f5ee3ab49767aed578e5e9ce1932465e0a2ef",
       "verification_sources": [
-        "https://panel.bidgecongress.org/uploads/books/book_2247_20261028150011.pdf"
+        "https://panel.bidgecongress.org/uploads/books/book_2247_20261030111601.pdf"
       ],
       "chapter_number": 6,
       "printed_pages": "213-246",
@@ -50,12 +50,12 @@
       "page_count": 34,
       "book_doi": null,
       "book_title": "Yapay Zekâ ve Dijital Teknolojilerde Güncel Araştırmalar: Algoritmalar, Görüntü İşleme ve Akıllı Uygulamalar",
-      "isbn": null,
+      "isbn": "978-625-5057-86-0",
       "editor": "Eyyüp Gülbandılar",
       "publisher": "BİDGE Yayınları",
       "publication_date": "2026-10-25",
-      "source_pdf_verified_on": "2026-10-28",
-      "verification_note": "The publisher replacement PDF has a temporary cover, ISBN: -, and no stated book or chapter DOI. Previous registrations refer to a different book title and page range and are excluded from the current index."
+      "source_pdf_verified_on": "2026-12-14",
+      "verification_note": "Final publisher PDF (uploaded by the publisher on 2026-10-30) has the final cover and states ISBN 978-625-5057-86-0 on its imprint page. Pages 3-306 are identical to the 2026-10-28 copy, so the chapter and its pagination are unchanged. No book or chapter DOI is printed in the PDF; previous registrations referring to a different book title and page range stay excluded from the current index."
     },
     {
       "id": "structure_aware",
@@ -327,18 +327,18 @@
       "doi_url": null,
       "doi_kind": null,
       "doi_status": "not-confirmed-for-replacement-book",
-      "sha256": "61b5b503369a3b4015db88e90fb30e57f6a2817c3b4106a01afd22f5abe0ddf6",
+      "sha256": "5267ddf2acbd42cf6ee3a81b073b1186db28a6c3d0fbb5dd98e5b79e7747dfd2",
       "verification_sources": [
-        "https://panel.bidgecongress.org/uploads/books/book_2247_20261028150011.pdf"
+        "https://panel.bidgecongress.org/uploads/books/book_2247_20261030111601.pdf"
       ],
       "editor": "Eyyüp Gülbandılar",
       "publisher": "BİDGE Yayınları",
-      "isbn": null,
+      "isbn": "978-625-5057-86-0",
       "publication_date": "2026-10-25",
       "contributed_chapter": "chapter",
       "page_count": 306,
-      "source_pdf_verified_on": "2026-10-28",
-      "verification_note": "The publisher replacement PDF has a temporary cover, ISBN: -, and no stated book or chapter DOI. Previous registrations refer to a different book title and page range and are excluded from the current index."
+      "source_pdf_verified_on": "2026-12-14",
+      "verification_note": "Final publisher PDF (uploaded by the publisher on 2026-10-30) has the final cover and states ISBN 978-625-5057-86-0 on its imprint page. Pages 3-306 are identical to the 2026-10-28 copy, so the chapter and its pagination are unchanged. No book or chapter DOI is printed in the PDF; previous registrations referring to a different book title and page range stay excluded from the current index."
     },
     {
       "id": "istanbul_proceedings",

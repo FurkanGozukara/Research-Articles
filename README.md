@@ -76,7 +76,7 @@ A curated collection of research articles, a book chapter, conference materials,
 
 The DOI bibliography was checked on **October 26, 2026** against original PDF text, embedded metadata and DOI links; [Crossref](https://api.crossref.org/works?query.author=Furkan%20G%C3%B6z%C3%BCkara&rows=100); the DOI Handle registry; [ORCID](https://orcid.org/0000-0001-9379-2163); the [Mersin University publication list](https://apbs.mersin.edu.tr/profiles/278952/makaleler); publisher records; ResearchGate thesis records; DataCite; and [OpenAlex](https://api.openalex.org/works?filter=author.id:A5091733798&per-page=100). Author and title searches included Turkish and English titles and the spellings Gözükara, Gozukara, and Goezuekara. After the October 28 book replacement, the full-PDF verification inventory contains 19 PDFs and 930 pages, including the complete book, extracted chapter, articles, theses, and standalone conference papers; proceedings volumes were checked at the relevant paper pages.
 
-The replacement book and extracted chapter were checked on **October 28, 2026** against the [publisher PDF](https://panel.bidgecongress.org/uploads/books/book_2247_20261028150011.pdf). Its title, chapter number, pagination, file paths, and hashes replace the previous book record; its ISBN and book/chapter DOI remain unconfirmed.
+The book was re-checked on **December 14, 2026** against the final [publisher PDF](https://panel.bidgecongress.org/uploads/books/book_2247_20261030111601.pdf), which has the final cover and states ISBN 978-625-5057-86-0. Pages 3-306 are identical to the October 28 copy, so the chapter number, pagination, and extracted chapter are unchanged; no book/chapter DOI is printed in the PDF.
 
 - **11 publisher/proceedings DOIs** were matched to Crossref records; **2 thesis repository DOIs** were confirmed against ResearchGate publication records and registered DOI handles. ResearchGate identifiers label deposited theses, and the original institutions remain listed below.
 - **ECCrawler:** no DOI identified in its PDF, [publisher archive](https://www.iaset.us/index.php/archives/international-journals/international-journal-of-computer-science-and-engineering?page=12), [ResearchGate publication record](https://www.researchgate.net/publication/338691823_FOCUSED_WEB_CRAWLER_DEVELOPMENT_CHALLENGES_ECCRAWLER), or the registry searches. This is an unresolved identifier, not proof that one can never be assigned.
@@ -166,7 +166,7 @@ Conference and event records are grouped by event so related papers, proceedings
 **Book:** *Yapay Zekâ ve Dijital Teknolojilerde Güncel Araştırmalar: Algoritmalar, Görüntü İşleme ve Akıllı Uygulamalar*  
 **Editor:** Prof. Dr. Eyyüp Gülbandılar  
 **Publisher / publication date:** BİDGE Yayınları, October 25, 2026  
-**ISBN:** Not stated in the replacement PDF (`ISBN: -`)  
+**ISBN:** 978-625-5057-86-0 (imprint page of the final publisher PDF)  
 **Chapter DOI:** Not confirmed for the replacement book  
 **Book DOI:** Not confirmed for the replacement book  
 **Pages:** Printed pages 213-246 (34 pages); full-book PDF pages 218-251  
@@ -178,9 +178,9 @@ This chapter examines DreamBooth, Textual Inversion, low-rank adaptation, and vi
 - [Individual chapter PDF (34 pages)](https://huggingface.co/MonsterMMORPG/ResearchArticles/resolve/main/Uretken_Gorsel_Modellerin_Kisisellestirilmesinde_Yeniden_Uretilebilirlik_ve_Degerlendirme_Furkan_Gozukara_2026.pdf)
 - [Complete edited book PDF (306 pages)](https://huggingface.co/MonsterMMORPG/ResearchArticles/resolve/main/Yapay_Zeka_ve_Dijital_Teknolojilerde_Guncel_Arastirmalar_Algoritmalar_Goruntu_Isleme_ve_Akilli_Uygulamalar_2026_Full_Book.pdf)
 - [Chapter within the complete book](https://huggingface.co/MonsterMMORPG/ResearchArticles/resolve/main/Yapay_Zeka_ve_Dijital_Teknolojilerde_Guncel_Arastirmalar_Algoritmalar_Goruntu_Isleme_ve_Akilli_Uygulamalar_2026_Full_Book.pdf#page=218)
-- [Publisher replacement PDF](https://panel.bidgecongress.org/uploads/books/book_2247_20261028150011.pdf)
+- [Publisher PDF (final, with ISBN)](https://panel.bidgecongress.org/uploads/books/book_2247_20261030111601.pdf)
 
-The replacement book was verified against the publisher PDF on October 28, 2026. It has a temporary cover, `ISBN: -`, and no stated book or chapter DOI. Earlier DOI registrations describe a different book title and pagination, so those identifiers are excluded from the current index pending publisher confirmation. The full-book bytes are preserved, and the extracted chapter preserves all 34 original pages and references.
+The full book was replaced on December 14, 2026 with the final publisher PDF: final cover and ISBN 978-625-5057-86-0 on the imprint page; pages 3-306 are unchanged from the October 28 copy. No book or chapter DOI is printed in the PDF. Earlier DOI registrations describe a different book title and pagination, so those identifiers are excluded from the current index pending publisher confirmation. The full-book bytes are preserved, and the extracted chapter preserves all 34 original pages and references.
 
 <a id="2026-structure-aware-rgb"></a>
 
