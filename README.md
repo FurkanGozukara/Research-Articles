@@ -9,6 +9,8 @@ A curated collection of research articles, a book chapter, conference materials,
 - Furkan Gözükara on YouTube : https://www.youtube.com/SECourses
 - Furkan Gözükara on Medium : https://medium.com/@furkangozukara
 
+Read the works on **[furkangozukara.com](https://furkangozukara.com/)**, watch the lectures on **[YouTube](https://www.youtube.com/@SECourses)**, and find the AI apps, installers and presets on **[Patreon](https://www.patreon.com/c/SECourses)**. For academic cooperation or questions about a paper, write through [the About page of furkangozukara.com](https://furkangozukara.com/about/).
+
 ## At a Glance
 
 - **16 publication entries:** 11 journal articles, 1 book chapter, 2 conference contributions, an MSc thesis, and a PhD thesis
@@ -71,6 +73,46 @@ A curated collection of research articles, a book chapter, conference materials,
 | 2026 | GAZİ AI TECH 2026 finalist poster photo - AI-TECH-169-1 | [JPG](https://huggingface.co/MonsterMMORPG/ResearchArticles/resolve/main/conferences/2026-Gazi-AI-Tech/2026-Gazi-AI-Tech-Finalist-Poster-Photo-GTIP-Recommendation-Customs-Inconsistency.jpg) | Poster photo | GAZİ AI TECH 2026 finalist project idea AI-TECH-169-1, advised by Furkan Gözükara | Not applicable |
 | 2026 | GAZİ AI TECH 2026 panel participation certificate (PDF) - Rawan Mokhtar Ahmed Abdelaziz | [PDF](https://huggingface.co/MonsterMMORPG/ResearchArticles/resolve/main/conferences/2026-Gazi-AI-Tech/2026-Gazi-AI-Tech-Certificate-Rawan-Abdelaziz-Panel-Participation.pdf) | Certificate | GAZİ AI TECH 2026 panel attended by the student of finalist project idea AI-TECH-169-1, advised by Furkan Gözükara | Not applicable |
 | 2026 | GAZİ AI TECH 2026 panel participation certificate - Rawan Mokhtar Ahmed Abdelaziz | [JPG](https://huggingface.co/MonsterMMORPG/ResearchArticles/resolve/main/conferences/2026-Gazi-AI-Tech/2026-Gazi-AI-Tech-Certificate-Rawan-Abdelaziz-Panel-Participation.jpg) | Certificate | GAZİ AI TECH 2026 panel attended by the student of finalist project idea AI-TECH-169-1, advised by Furkan Gözükara | Not applicable |
+
+## Read Each Work on furkangozukara.com
+
+Every work has its own page with the abstract, ready citations and the PDF.
+
+- [Local Generative AI Hardware, VRAM Compatibility & Cloud GPU Architecture Matrix (2026)](https://furkangozukara.com/research/local-generative-ai-hardware-vram-compatibility-matrix-technical-note/)
+- [RTX 5090 vs RTX 4090 vs RTX 3090 Ti: Measured Local Generative AI Speeds (2026)](https://furkangozukara.com/research/rtx-5090-4090-3090-ti-local-generative-ai-speeds-technical-note/)
+- [Üretken Görsel Modellerin Kişiselleştirilmesinde Yeniden Üretilebilirlik ve Değerlendirme](https://furkangozukara.com/research/reproducibility-evaluation-personalizing-generative-visual-models/)
+- [Structure-Aware RGB Channel Reconstruction for YOLOv8-Based Oyster Mushroom Detection](https://furkangozukara.com/research/structure-aware-rgb-channel-reconstruction-yolov8-oyster-mushroom-detection/)
+- [Evaluating Machine Learning Algorithms for Forecasting Residential Property Prices in Bishkek](https://furkangozukara.com/research/machine-learning-residential-property-price-forecasting-bishkek/)
+- [Directional Alignment Penalty: A Lightweight Localization Loss for Improved Bounding Box Regression in YOLOv8](https://furkangozukara.com/research/directional-alignment-penalty-yolov8-bounding-box-regression/)
+- [Implementation of Modified Effective Butterfly Optimizer in Solving Multi-Objective Pareto Optimal Power Flow Problem with Renewable Uncertainties](https://furkangozukara.com/research/modified-effective-butterfly-optimizer-multi-objective-optimal-power-flow/)
+- [Letter and Person Recognition in Freeform Air-Writing Using Machine Learning Algorithms](https://furkangozukara.com/research/letter-person-recognition-freeform-air-writing-machine-learning/)
+- [Challenges and Possible Severe Legal Consequences of Application Users Identification from CNG-Logs](https://furkangozukara.com/research/application-users-identification-cgn-logs-legal-consequences/)
+- [An Incremental Hierarchical Clustering Based System For Record Linkage In E-Commerce Domain](https://furkangozukara.com/research/incremental-hierarchical-clustering-record-linkage-e-commerce/)
+- [Efficient Feature Selection for Product Labeling over Unstructured Data](https://furkangozukara.com/research/efficient-feature-selection-product-labeling-unstructured-data/)
+- [Focused Web Crawler Development Challenges: ECCrawler](https://furkangozukara.com/research/focused-web-crawler-development-challenges-eccrawler/)
+- [An Experimental Investigation of Document Vector Computation Methods for Sentiment Analysis of Turkish and English Reviews](https://furkangozukara.com/research/document-vector-methods-sentiment-analysis-turkish-english-reviews/)
+- [A Product Search Engine Supporting “Best Product” Queries](https://furkangozukara.com/research/product-search-engine-best-product-queries/)
+- [Product Search Engine Using Product Name Recognition and Sentiment Analysis](https://furkangozukara.com/research/phd-thesis-product-search-engine-name-recognition-sentiment-analysis/)
+- [A Product Search Engine Supporting “Best Product” Queries (IMSEC 2016 presentation)](https://furkangozukara.com/research/product-search-engine-best-product-queries-imsec-2016/)
+- [New Metrics for Clustering of Identical Products over Imperfect Data](https://furkangozukara.com/research/new-metrics-clustering-identical-products-imperfect-data/)
+- [Fiyat Karşılaştırmalı Ürün Arama Motoru Geliştirme](https://furkangozukara.com/research/msc-thesis-price-comparison-product-search-engine/)
+
+## Free Video Lectures by the Author
+
+Three 14-lecture courses are free to watch. The LoRA lecture shows in practice what the 2026 book chapter discusses.
+
+<table>
+<tr>
+<td width="50%" align="center" valign="top"><a href="https://www.youtube.com/watch?v=KgUhPAOjagI"><img src="https://img.youtube.com/vi/KgUhPAOjagI/maxresdefault.jpg" width="100%" alt="Generative AI Full Course - Lecture 1: Make AI Images on Your Own PC Starting From Scratch"></a><br><a href="https://www.youtube.com/watch?v=KgUhPAOjagI"><b>Generative AI Full Course - Lecture 1: Make AI Images on Your Own PC Starting From Scratch</b></a><br><a href="https://furkangozukara.com/videos/generative-ai-full-course-lecture-1-from-a-fresh-windows-pc-to-your/">Chapters, notes and transcript</a></td>
+<td width="50%" align="center" valign="top"><a href="https://www.youtube.com/watch?v=QSnsfBXjMJY"><img src="https://img.youtube.com/vi/QSnsfBXjMJY/maxresdefault.jpg" width="100%" alt="Generative AI Full Course - Lecture 9: From a Stranger to a Clear Likeness: LoRA Training in ComfyUI"></a><br><a href="https://www.youtube.com/watch?v=QSnsfBXjMJY"><b>Generative AI Full Course - Lecture 9: From a Stranger to a Clear Likeness: LoRA Training in ComfyUI</b></a><br><a href="https://furkangozukara.com/videos/generative-ai-full-course-lecture-9-train-your-own-lora-in-comfyui/">Chapters, notes and transcript</a></td>
+</tr>
+<tr>
+<td width="50%" align="center" valign="top"><a href="https://www.youtube.com/watch?v=36YhAfCZrB4"><img src="https://img.youtube.com/vi/36YhAfCZrB4/maxresdefault.jpg" width="100%" alt="The Software Lifecycle Behind a Room Booking | Software Engineering Full Course, Lecture 1"></a><br><a href="https://www.youtube.com/watch?v=36YhAfCZrB4"><b>The Software Lifecycle Behind a Room Booking | Software Engineering Full Course, Lecture 1</b></a><br><a href="https://furkangozukara.com/videos/software-engineering-tutorial-full-course-lecture-1-build-software/">Chapters, notes and transcript</a></td>
+<td width="50%" align="center" valign="top"><a href="https://www.youtube.com/watch?v=Sk-4ol8IvQc"><img src="https://img.youtube.com/vi/Sk-4ol8IvQc/maxresdefault.jpg" width="100%" alt="Blender Full Course: Make Your First 3D Scene From Simple Shapes | Lecture 1"></a><br><a href="https://www.youtube.com/watch?v=Sk-4ol8IvQc"><b>Blender Full Course: Make Your First 3D Scene From Simple Shapes | Lecture 1</b></a><br><a href="https://furkangozukara.com/videos/blender-full-course-lecture-1-beginner-tutorial-for-modeling/">Chapters, notes and transcript</a></td>
+</tr>
+</table>
+
+Course pages with notes and transcripts: [Generative AI](https://furkangozukara.com/playlists/generative-ai-full-course-comfyui-tutorial-for-image-video-audio-3d/) · [Software Engineering](https://furkangozukara.com/playlists/software-engineering-full-course-requirements-design-testing-delivery/) · [Blender](https://furkangozukara.com/playlists/blender-full-course-3d-modeling-materials-rendering-animation-14/)
 
 ## DOI Verification
 
