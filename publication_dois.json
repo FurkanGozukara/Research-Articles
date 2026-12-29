@@ -5,7 +5,7 @@
     "orcid": "0000-0001-9379-2163"
   },
   "authored_work_count": 17,
-  "distinct_doi_count": 15,
+  "distinct_doi_count": 17,
   "verification_scope": {
     "full_pdf_count": 23,
     "pages_scanned": 1436,
@@ -68,26 +68,30 @@
       "type": "book-chapter",
       "pdf": "Uretken_Gorsel_Modellerin_Kisisellestirilmesinde_Yeniden_Uretilebilirlik_ve_Degerlendirme_Furkan_Gozukara_2026.pdf",
       "pdf_url": "https://huggingface.co/MonsterMMORPG/ResearchArticles/resolve/main/Uretken_Gorsel_Modellerin_Kisisellestirilmesinde_Yeniden_Uretilebilirlik_ve_Degerlendirme_Furkan_Gozukara_2026.pdf",
-      "doi": null,
-      "doi_url": null,
-      "doi_kind": null,
-      "doi_status": "not-confirmed-for-replacement-book",
+      "doi": "10.70269/10.70269/1683491473",
+      "doi_url": "https://doi.org/10.70269/10.70269/1683491473",
+      "doi_kind": "publication",
+      "doi_status": "registered",
       "sha256": "8683f16a10e3acedfe0922bf748f5ee3ab49767aed578e5e9ce1932465e0a2ef",
       "verification_sources": [
+        "https://api.crossref.org/works/10.70269/10.70269/1683491473",
+        "https://doi.org/api/handles/10.70269/10.70269/1683491473",
+        "https://panel.bidgecongress.org/doi-OHNWRN4TC9HV",
         "https://panel.bidgecongress.org/uploads/books/book_2247_20261030111601.pdf"
       ],
       "chapter_number": 6,
       "printed_pages": "213-246",
       "source_pdf_pages": "218-251",
       "page_count": 34,
-      "book_doi": null,
+      "book_doi": "10.70269/OHNWRN4TC9HV",
       "book_title": "Yapay Zekâ ve Dijital Teknolojilerde Güncel Araştırmalar: Algoritmalar, Görüntü İşleme ve Akıllı Uygulamalar",
       "isbn": "978-625-5057-86-0",
       "editor": "Eyyüp Gülbandılar",
       "publisher": "BİDGE Yayınları",
       "publication_date": "2026-10-25",
       "source_pdf_verified_on": "2026-12-14",
-      "verification_note": "Final publisher PDF (uploaded by the publisher on 2026-10-30) has the final cover and states ISBN 978-625-5057-86-0 on its imprint page. Pages 3-306 are identical to the 2026-10-28 copy, so the chapter and its pagination are unchanged. No book or chapter DOI is printed in the PDF; previous registrations referring to a different book title and page range stay excluded from the current index."
+      "doi_verified_on": "2026-12-30",
+      "verification_note": "Final publisher PDF (uploaded by the publisher on 2026-10-30) has the final cover and states ISBN 978-625-5057-86-0 on its imprint page. Pages 3-306 are identical to the 2026-10-28 copy, so the chapter and its pagination are unchanged. Although no DOI is printed inside the PDF itself, Crossref and the DOI Handle registry confirm chapter DOI 10.70269/10.70269/1683491473 (registered 2026-10-30, ISBN 978-625-5057-86-0, pp. 213-246, parent book DOI 10.70269/OHNWRN4TC9HV); earlier registrations for the superseded book remain excluded."
     },
     {
       "id": "structure_aware",
@@ -382,12 +386,15 @@
       "type": "edited-book",
       "pdf": "Yapay_Zeka_ve_Dijital_Teknolojilerde_Guncel_Arastirmalar_Algoritmalar_Goruntu_Isleme_ve_Akilli_Uygulamalar_2026_Full_Book.pdf",
       "pdf_url": "https://huggingface.co/MonsterMMORPG/ResearchArticles/resolve/main/Yapay_Zeka_ve_Dijital_Teknolojilerde_Guncel_Arastirmalar_Algoritmalar_Goruntu_Isleme_ve_Akilli_Uygulamalar_2026_Full_Book.pdf",
-      "doi": null,
-      "doi_url": null,
-      "doi_kind": null,
-      "doi_status": "not-confirmed-for-replacement-book",
+      "doi": "10.70269/OHNWRN4TC9HV",
+      "doi_url": "https://doi.org/10.70269/OHNWRN4TC9HV",
+      "doi_kind": "publication",
+      "doi_status": "registered",
       "sha256": "5267ddf2acbd42cf6ee3a81b073b1186db28a6c3d0fbb5dd98e5b79e7747dfd2",
       "verification_sources": [
+        "https://api.crossref.org/works/10.70269/OHNWRN4TC9HV",
+        "https://doi.org/api/handles/10.70269/OHNWRN4TC9HV",
+        "https://panel.bidgecongress.org/doi-OHNWRN4TC9HV",
         "https://panel.bidgecongress.org/uploads/books/book_2247_20261030111601.pdf"
       ],
       "editor": "Eyyüp Gülbandılar",
@@ -397,7 +404,8 @@
       "contributed_chapter": "chapter",
       "page_count": 306,
       "source_pdf_verified_on": "2026-12-14",
-      "verification_note": "Final publisher PDF (uploaded by the publisher on 2026-10-30) has the final cover and states ISBN 978-625-5057-86-0 on its imprint page. Pages 3-306 are identical to the 2026-10-28 copy, so the chapter and its pagination are unchanged. No book or chapter DOI is printed in the PDF; previous registrations referring to a different book title and page range stay excluded from the current index."
+      "doi_verified_on": "2026-12-30",
+      "verification_note": "Final publisher PDF (uploaded by the publisher on 2026-10-30) has the final cover and states ISBN 978-625-5057-86-0 on its imprint page. Pages 3-306 are identical to the 2026-10-28 copy, so the chapter and its pagination are unchanged. Although no DOI is printed inside the PDF itself, Crossref and the DOI Handle registry confirm book DOI 10.70269/OHNWRN4TC9HV (registered 2026-10-30, ISBN 978-625-5057-86-0, resolving to https://panel.bidgecongress.org/doi-OHNWRN4TC9HV); earlier registrations for the superseded book remain excluded."
     },
     {
       "id": "istanbul_proceedings",
@@ -610,5 +618,5 @@
       "sha256": "eb3c50ed58994dbab598525bdb72c7a956f14d019a4c0dea07b2cff2f284c502"
     }
   ],
-  "updated_on": "2026-12-29"
+  "updated_on": "2026-12-30"
 }
