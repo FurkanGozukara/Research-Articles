@@ -7,8 +7,8 @@
   "authored_work_count": 17,
   "distinct_doi_count": 15,
   "verification_scope": {
-    "full_pdf_count": 20,
-    "pages_scanned": 951,
+    "full_pdf_count": 23,
+    "pages_scanned": 1436,
     "sources": [
       "Crossref",
       "DOI Handle registry",
@@ -48,6 +48,7 @@
       ],
       "chapter_number": 15,
       "printed_pages": "307-327",
+      "source_pdf_pages": "313-333",
       "crossref_pages": "307-328",
       "page_count": 21,
       "book_doi": "10.54637/vizetek.9786253827281",
@@ -58,7 +59,7 @@
       "publisher": "Vizetek Yayıncılık",
       "publication_date": "2026-12-25",
       "source_pdf_verified_on": "2026-12-29",
-      "verification_note": "Publisher chapter PDF (21 pages, printed pp. 307-327; Crossref and LibraryTürk list pp. 307-328). Registered in Crossref on 2026-12-28 with publication date 2026-12-25, E-ISBN 978-625-382-728-1, and parent book DOI 10.54637/vizetek.9786253827281."
+      "verification_note": "Official publisher chapter PDF (21 pages, printed pp. 307-327; pixel- and text-identical to full-book PDF pages 313-333, followed by blank p. 334 = printed p. 328, matching Crossref and LibraryTürk pp. 307-328). Registered in Crossref on 2026-12-28 with publication date 2026-12-25, E-ISBN 978-625-382-728-1, and parent book DOI 10.54637/vizetek.9786253827281."
     },
     {
       "id": "chapter",
@@ -348,6 +349,33 @@
   ],
   "supporting_books": [
     {
+      "id": "vizetek_book",
+      "title": "İnovatif Yazılım Teknolojileri ve Yapay Zekâ Uygulamaları",
+      "year": 2026,
+      "type": "edited-book",
+      "pdf": "Inovatif_Yazilim_Teknolojileri_ve_Yapay_Zeka_Uygulamalari_2026_Full_Book.pdf",
+      "pdf_url": "https://huggingface.co/MonsterMMORPG/ResearchArticles/resolve/main/Inovatif_Yazilim_Teknolojileri_ve_Yapay_Zeka_Uygulamalari_2026_Full_Book.pdf",
+      "doi": "10.54637/vizetek.9786253827281",
+      "doi_url": "https://doi.org/10.54637/vizetek.9786253827281",
+      "doi_kind": "publication",
+      "doi_status": "registered",
+      "sha256": "0162c097c25a6f226489661fb040427c5df17998c686f050927a29a9d0881482",
+      "verification_sources": [
+        "https://api.crossref.org/works/10.54637/vizetek.9786253827281",
+        "https://doi.org/api/handles/10.54637/vizetek.9786253827281",
+        "https://www.libraryturk.com/kitap-detaylari-inovatif-yazilim-teknolojileri-ve-yapay-zek-uygulamalari?v=9786253827281"
+      ],
+      "editor": "Eyyüp Gülbandılar",
+      "publisher": "Vizetek Yayıncılık",
+      "isbn": "978-625-382-728-1",
+      "edition": "1",
+      "publication_date": "2026-12-25",
+      "contributed_chapter": "rag_chapter",
+      "page_count": 478,
+      "source_pdf_verified_on": "2026-12-29",
+      "verification_note": "Official publisher full edited book PDF (478 PDF pages: 6 front-matter pages + 22 chapters spanning printed pp. 1-472). Imprint page states E-ISBN 978-625-382-728-1, DOI 10.54637/vizetek.9786253827281, Ankara / Aralık 2026, publisher certificate no. 41575. Official cover is provided separately in Inovatif_Yazilim_Teknolojileri_ve_Yapay_Zeka_Uygulamalari_2026_Book_Cover.pdf."
+    },
+    {
       "id": "book",
       "title": "Yapay Zekâ ve Dijital Teknolojilerde Güncel Araştırmalar: Algoritmalar, Görüntü İşleme ve Akıllı Uygulamalar",
       "year": 2026,
@@ -412,27 +440,34 @@
   "counting_note": "The IMSEC proceedings abstract/presentation and its related journal special-issue full paper are separate publication entries for the same study.",
   "supporting_documents": [
     {
-      "id": "vizetek_2026_book_record",
-      "title": "İnovatif Yazılım Teknolojileri ve Yapay Zekâ Uygulamaları — LibraryTürk book publication record",
+      "id": "vizetek_2026_book_cover",
+      "title": "İnovatif Yazılım Teknolojileri ve Yapay Zekâ Uygulamaları — Official book cover",
       "year": 2026,
-      "type": "book-publication-record",
-      "file": "Inovatif_Yazilim_Teknolojileri_ve_Yapay_Zeka_Uygulamalari_2026_LibraryTurk_Book_Record.png",
-      "file_url": "https://huggingface.co/MonsterMMORPG/ResearchArticles/resolve/main/Inovatif_Yazilim_Teknolojileri_ve_Yapay_Zeka_Uygulamalari_2026_LibraryTurk_Book_Record.png",
-      "doi": "10.54637/vizetek.9786253827281",
-      "doi_url": "https://doi.org/10.54637/vizetek.9786253827281",
-      "doi_kind": "publication",
-      "doi_status": "registered",
-      "isbn": "978-625-382-728-1",
-      "editor": "Eyyüp Gülbandılar",
-      "publisher": "Vizetek Yayıncılık",
-      "publication_date": "2026-12-25",
-      "related_material": "Chapter 15, printed pp. 307-327 (Crossref/LibraryTürk pp. 307-328)",
-      "verification_sources": [
-        "https://api.crossref.org/works/10.54637/vizetek.9786253827281",
-        "https://doi.org/api/handles/10.54637/vizetek.9786253827281",
-        "https://www.libraryturk.com/kitap-detaylari-inovatif-yazilim-teknolojileri-ve-yapay-zek-uygulamalari?v=9786253827281"
-      ],
-      "sha256": "274c9b02e397bdc103e4bb85f59019fd50e81d79ed7b8a19a31b5bf306e0e54d"
+      "type": "book-cover",
+      "file": "Inovatif_Yazilim_Teknolojileri_ve_Yapay_Zeka_Uygulamalari_2026_Book_Cover.pdf",
+      "file_url": "https://huggingface.co/MonsterMMORPG/ResearchArticles/resolve/main/Inovatif_Yazilim_Teknolojileri_ve_Yapay_Zeka_Uygulamalari_2026_Book_Cover.pdf",
+      "doi": null,
+      "doi_url": null,
+      "doi_kind": null,
+      "doi_status": "not_applicable",
+      "related_material": "Chapter 15, Vizetek Yayıncılık (E-ISBN 978-625-382-728-1)",
+      "page_count": 1,
+      "sha256": "c308d4f6d657e9c546890817edca5bfccdbceedf78fec00359d4c032c5d3e020"
+    },
+    {
+      "id": "vizetek_2026_front_matter",
+      "title": "İnovatif Yazılım Teknolojileri ve Yapay Zekâ Uygulamaları — Front matter, imprint, and table of contents",
+      "year": 2026,
+      "type": "front-matter",
+      "file": "Inovatif_Yazilim_Teknolojileri_ve_Yapay_Zeka_Uygulamalari_2026_Front_Matter_and_TOC.pdf",
+      "file_url": "https://huggingface.co/MonsterMMORPG/ResearchArticles/resolve/main/Inovatif_Yazilim_Teknolojileri_ve_Yapay_Zeka_Uygulamalari_2026_Front_Matter_and_TOC.pdf",
+      "doi": null,
+      "doi_url": null,
+      "doi_kind": null,
+      "doi_status": "not_applicable",
+      "related_material": "Chapter 15, Vizetek Yayıncılık (E-ISBN 978-625-382-728-1, pp. 307-327)",
+      "page_count": 6,
+      "sha256": "97b33ea0a7788450f24a5c03317366a68aefce7ccb276103944cb9c7d43897dc"
     },
     {
       "id": "imsec_2016_certificate",
