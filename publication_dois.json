@@ -4,11 +4,11 @@
     "name": "Furkan Gözükara",
     "orcid": "0000-0001-9379-2163"
   },
-  "authored_work_count": 16,
-  "distinct_doi_count": 13,
+  "authored_work_count": 17,
+  "distinct_doi_count": 15,
   "verification_scope": {
-    "full_pdf_count": 19,
-    "pages_scanned": 930,
+    "full_pdf_count": 20,
+    "pages_scanned": 951,
     "sources": [
       "Crossref",
       "DOI Handle registry",
@@ -29,6 +29,37 @@
     "replacement_book_checked_on": "2026-10-28"
   },
   "authored_works": [
+    {
+      "id": "rag_chapter",
+      "title": "Kurumsal Belgeler İçin Bilgi Erişimiyle Desteklenen Üretim Sistemleri",
+      "year": 2026,
+      "type": "book-chapter",
+      "pdf": "Kurumsal_Belgeler_Icin_Bilgi_Erisimiyle_Desteklenen_Uretim_Sistemleri_Furkan_Gozukara_2026.pdf",
+      "pdf_url": "https://huggingface.co/MonsterMMORPG/ResearchArticles/resolve/main/Kurumsal_Belgeler_Icin_Bilgi_Erisimiyle_Desteklenen_Uretim_Sistemleri_Furkan_Gozukara_2026.pdf",
+      "doi": "10.54637/vizetek.9786253827281.15",
+      "doi_url": "https://doi.org/10.54637/vizetek.9786253827281.15",
+      "doi_kind": "publication",
+      "doi_status": "registered",
+      "sha256": "79b9477470087ff7f710305346dd75b04f59284d96ceb80fe1a64afe28b3a3ee",
+      "verification_sources": [
+        "https://api.crossref.org/works/10.54637/vizetek.9786253827281.15",
+        "https://doi.org/api/handles/10.54637/vizetek.9786253827281.15",
+        "https://www.libraryturk.com/kitap-detaylari-inovatif-yazilim-teknolojileri-ve-yapay-zek-uygulamalari?v=9786253827281"
+      ],
+      "chapter_number": 15,
+      "printed_pages": "307-327",
+      "crossref_pages": "307-328",
+      "page_count": 21,
+      "book_doi": "10.54637/vizetek.9786253827281",
+      "book_title": "İnovatif Yazılım Teknolojileri ve Yapay Zekâ Uygulamaları",
+      "isbn": "978-625-382-728-1",
+      "edition": "1",
+      "editor": "Eyyüp Gülbandılar",
+      "publisher": "Vizetek Yayıncılık",
+      "publication_date": "2026-12-25",
+      "source_pdf_verified_on": "2026-12-29",
+      "verification_note": "Publisher chapter PDF (21 pages, printed pp. 307-327; Crossref and LibraryTürk list pp. 307-328). Registered in Crossref on 2026-12-28 with publication date 2026-12-25, E-ISBN 978-625-382-728-1, and parent book DOI 10.54637/vizetek.9786253827281."
+    },
     {
       "id": "chapter",
       "title": "Üretken Görsel Modellerin Kişiselleştirilmesinde Yeniden Üretilebilirlik ve Değerlendirme",
@@ -377,9 +408,32 @@
       "sha256": "986ba7f6af102d89bf1561862628d4ef968b4cbdab0f7ab5f69c6095c7aa7072"
     }
   ],
-  "publication_entry_count": 16,
+  "publication_entry_count": 17,
   "counting_note": "The IMSEC proceedings abstract/presentation and its related journal special-issue full paper are separate publication entries for the same study.",
   "supporting_documents": [
+    {
+      "id": "vizetek_2026_book_record",
+      "title": "İnovatif Yazılım Teknolojileri ve Yapay Zekâ Uygulamaları — LibraryTürk book publication record",
+      "year": 2026,
+      "type": "book-publication-record",
+      "file": "Inovatif_Yazilim_Teknolojileri_ve_Yapay_Zeka_Uygulamalari_2026_LibraryTurk_Book_Record.png",
+      "file_url": "https://huggingface.co/MonsterMMORPG/ResearchArticles/resolve/main/Inovatif_Yazilim_Teknolojileri_ve_Yapay_Zeka_Uygulamalari_2026_LibraryTurk_Book_Record.png",
+      "doi": "10.54637/vizetek.9786253827281",
+      "doi_url": "https://doi.org/10.54637/vizetek.9786253827281",
+      "doi_kind": "publication",
+      "doi_status": "registered",
+      "isbn": "978-625-382-728-1",
+      "editor": "Eyyüp Gülbandılar",
+      "publisher": "Vizetek Yayıncılık",
+      "publication_date": "2026-12-25",
+      "related_material": "Chapter 15, printed pp. 307-327 (Crossref/LibraryTürk pp. 307-328)",
+      "verification_sources": [
+        "https://api.crossref.org/works/10.54637/vizetek.9786253827281",
+        "https://doi.org/api/handles/10.54637/vizetek.9786253827281",
+        "https://www.libraryturk.com/kitap-detaylari-inovatif-yazilim-teknolojileri-ve-yapay-zek-uygulamalari?v=9786253827281"
+      ],
+      "sha256": "274c9b02e397bdc103e4bb85f59019fd50e81d79ed7b8a19a31b5bf306e0e54d"
+    },
     {
       "id": "imsec_2016_certificate",
       "title": "IMSEC 2016 participation certificate - Furkan Gözükara",
@@ -521,5 +575,5 @@
       "sha256": "eb3c50ed58994dbab598525bdb72c7a956f14d019a4c0dea07b2cff2f284c502"
     }
   ],
-  "updated_on": "2026-12-12"
+  "updated_on": "2026-12-29"
 }

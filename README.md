@@ -1,6 +1,6 @@
 # Research Articles by Furkan Gözükara
 
-A curated collection of research articles, a book chapter, conference materials, and theses by **Furkan Gözükara** and collaborators, spanning **2012-2026**.
+A curated collection of research articles, book chapters, conference materials, and theses by **Furkan Gözükara** and collaborators, spanning **2012-2026**.
 
 - Furkan Gözükara on X : https://x.com/FurkanGozukara
 - Furkan Gözükara on Google Scholar : https://scholar.google.com/citations?view_op=list_works&hl=en&hl=en&user=_2_KAUsAAAAJ
@@ -13,12 +13,12 @@ Read the works on **[furkangozukara.com](https://furkangozukara.com/)**, watch t
 
 ## At a Glance
 
-- **16 publication entries:** 11 journal articles, 1 book chapter, 2 conference contributions, an MSc thesis, and a PhD thesis
+- **17 publication entries:** 11 journal articles, 2 book chapters, 2 conference contributions, an MSc thesis, and a PhD thesis
 - The IMSEC presentation/proceedings abstract and its related journal special-issue full paper are indexed separately for the same study.
-- **Full 2026 edited book** plus the separately downloadable 34-page chapter
-- **13 distinct DOI records:** 10 journal-article DOIs, 1 proceedings-book DOI, and 2 ResearchGate thesis DOIs
+- **Two 2026 edited-book chapters:** a 21-page Vizetek Yayıncılık chapter with its LibraryTürk book publication record, and a 34-page BİDGE Yayınları chapter alongside the full edited book PDF
+- **15 distinct DOI records:** 10 journal-article DOIs, 1 book-chapter DOI, 1 edited-book DOI, 1 proceedings-book DOI, and 2 ResearchGate thesis DOIs
 - **4 conference and event collections** with event-specific folders for papers, proceedings, certificates, programs, participant records, posters, and poster photos
-- Core themes: **product search**, **record linkage**, **focused web crawling**, **sentiment analysis**, **computer vision**, **generative AI**, **cyber forensics**, and **human-computer interaction**
+- Core themes: **retrieval-augmented generation (RAG)**, **large language models**, **product search**, **record linkage**, **focused web crawling**, **sentiment analysis**, **computer vision**, **generative AI**, **cyber forensics**, and **human-computer interaction**
 - Includes both **method papers** and **full-system theses** that connect crawling, normalization, matching, ranking, and evaluation
 
 ## Research Themes
@@ -31,6 +31,7 @@ Read the works on **[furkangozukara.com](https://furkangozukara.com/)**, watch t
 - Cyber forensics and evidentiary risk analysis
 - Air-writing recognition and human-computer interaction
 - Generative visual-model personalization, reproducibility, and evaluation
+- Retrieval-augmented generation (RAG), enterprise information retrieval, citation grounding, and LLM system evaluation
 
 ## Quick Index
 
@@ -38,6 +39,7 @@ Read the works on **[furkangozukara.com](https://furkangozukara.com/)**, watch t
 
 | Year | Title | Files | Type | Venue / Source | Focus | DOI |
 |---|---|---|---|---|---|---|
+| 2026 | [Kurumsal Belgeler İçin Bilgi Erişimiyle Desteklenen Üretim Sistemleri](https://huggingface.co/MonsterMMORPG/ResearchArticles/blob/main/Kurumsal_Belgeler_Icin_Bilgi_Erisimiyle_Desteklenen_Uretim_Sistemleri_Furkan_Gozukara_2026.pdf) | [Chapter PDF](https://huggingface.co/MonsterMMORPG/ResearchArticles/resolve/main/Kurumsal_Belgeler_Icin_Bilgi_Erisimiyle_Desteklenen_Uretim_Sistemleri_Furkan_Gozukara_2026.pdf) / [LibraryTürk record](https://huggingface.co/MonsterMMORPG/ResearchArticles/resolve/main/Inovatif_Yazilim_Teknolojileri_ve_Yapay_Zeka_Uygulamalari_2026_LibraryTurk_Book_Record.png) | Book chapter | Vizetek Yayıncılık; Chapter 15, pp. 307-327 | Enterprise RAG, LLMs, versioning, access control, citation grounding, evaluation | [10.54637/vizetek.9786253827281.15](https://doi.org/10.54637/vizetek.9786253827281.15) |
 | 2026 | [Üretken Görsel Modellerin Kişiselleştirilmesinde Yeniden Üretilebilirlik ve Değerlendirme](https://huggingface.co/MonsterMMORPG/ResearchArticles/blob/main/Uretken_Gorsel_Modellerin_Kisisellestirilmesinde_Yeniden_Uretilebilirlik_ve_Degerlendirme_Furkan_Gozukara_2026.pdf) | [Chapter PDF](https://huggingface.co/MonsterMMORPG/ResearchArticles/resolve/main/Uretken_Gorsel_Modellerin_Kisisellestirilmesinde_Yeniden_Uretilebilirlik_ve_Degerlendirme_Furkan_Gozukara_2026.pdf) / [Full book PDF](https://huggingface.co/MonsterMMORPG/ResearchArticles/resolve/main/Yapay_Zeka_ve_Dijital_Teknolojilerde_Guncel_Arastirmalar_Algoritmalar_Goruntu_Isleme_ve_Akilli_Uygulamalar_2026_Full_Book.pdf) | Book chapter | BİDGE Yayınları; Chapter 6, pp. 213-246 | Generative visual models, personalization, reproducibility, evaluation | Not confirmed for the replacement book |
 | 2026 | [Structure-Aware RGB Channel Reconstruction for YOLOv8-Based Oyster Mushroom Detection](https://huggingface.co/MonsterMMORPG/ResearchArticles/blob/main/Structure_Aware_RGB_Channel_Reconstruction_for_YOLOv8_Based_Oyster_Mushroom_Detection.pdf) | [PDF](https://huggingface.co/MonsterMMORPG/ResearchArticles/resolve/main/Structure_Aware_RGB_Channel_Reconstruction_for_YOLOv8_Based_Oyster_Mushroom_Detection.pdf) | Journal article | Agriculture, Vol. 16, No. 18, Article 1985 | YOLOv8, oyster mushroom detection, structural input channels | [10.3390/agriculture16181985](https://doi.org/10.3390/agriculture16181985) |
 | 2026 | [Evaluating Machine Learning Algorithms for Forecasting Residential Property Prices in Bishkek](https://huggingface.co/MonsterMMORPG/ResearchArticles/blob/main/conferences/2026-Istanbul-Congress/2026-Istanbul-Congress-Full-Paper-Evaluating-Machine-Learning-Algorithms-for-Forecasting-Residential-Property-Prices-in-Bishkek.pdf) | [PDF](https://huggingface.co/MonsterMMORPG/ResearchArticles/resolve/main/conferences/2026-Istanbul-Congress/2026-Istanbul-Congress-Full-Paper-Evaluating-Machine-Learning-Algorithms-for-Forecasting-Residential-Property-Prices-in-Bishkek.pdf) | Conference paper | 26th International Istanbul Scientific Research Congress, pp. 653-664 | Property-price forecasting, machine learning | Proceedings book: [10.30546/19023.978-9952-610-87-1.2026.100.1144.](https://doi.org/10.30546/19023.978-9952-610-87-1.2026.100.1144.) |
@@ -60,6 +62,7 @@ Read the works on **[furkangozukara.com](https://furkangozukara.com/)**, watch t
 
 | Year | Material | File | Type | Related work | DOI |
 |---|---|---|---|---|---|
+| 2026 | [İnovatif Yazılım Teknolojileri ve Yapay Zekâ Uygulamaları — LibraryTürk book publication record](https://huggingface.co/MonsterMMORPG/ResearchArticles/blob/main/Inovatif_Yazilim_Teknolojileri_ve_Yapay_Zeka_Uygulamalari_2026_LibraryTurk_Book_Record.png) | [PNG](https://huggingface.co/MonsterMMORPG/ResearchArticles/resolve/main/Inovatif_Yazilim_Teknolojileri_ve_Yapay_Zeka_Uygulamalari_2026_LibraryTurk_Book_Record.png) | Book publication record | Chapter 15, printed pp. 307-327 (Crossref/LibraryTürk pp. 307-328) | [10.54637/vizetek.9786253827281](https://doi.org/10.54637/vizetek.9786253827281) |
 | 2026 | [Yapay Zekâ ve Dijital Teknolojilerde Güncel Araştırmalar: Algoritmalar, Görüntü İşleme ve Akıllı Uygulamalar](https://huggingface.co/MonsterMMORPG/ResearchArticles/blob/main/Yapay_Zeka_ve_Dijital_Teknolojilerde_Guncel_Arastirmalar_Algoritmalar_Goruntu_Isleme_ve_Akilli_Uygulamalar_2026_Full_Book.pdf) | [PDF](https://huggingface.co/MonsterMMORPG/ResearchArticles/resolve/main/Yapay_Zeka_ve_Dijital_Teknolojilerde_Guncel_Arastirmalar_Algoritmalar_Goruntu_Isleme_ve_Akilli_Uygulamalar_2026_Full_Book.pdf) | Full edited book | Chapter 6, printed pp. 213-246 | Not confirmed for the replacement book |
 | 2026 | [26th International Istanbul Scientific Research Congress on Life, Engineering, Architecture and Mathematical Sciences: Congress Proceedings Book](https://huggingface.co/MonsterMMORPG/ResearchArticles/blob/main/conferences/2026-Istanbul-Congress/2026-Istanbul-Congress-Proceedings-Book.pdf) | [PDF](https://huggingface.co/MonsterMMORPG/ResearchArticles/resolve/main/conferences/2026-Istanbul-Congress/2026-Istanbul-Congress-Proceedings-Book.pdf) | Proceedings book | Bishkek paper, printed pp. 653-664 | [10.30546/19023.978-9952-610-87-1.2026.100.1144.](https://doi.org/10.30546/19023.978-9952-610-87-1.2026.100.1144.) |
 | 2016 | [1st International Mediterranean Science and Engineering Congress (IMSEC 2016): Proceedings Book](https://huggingface.co/MonsterMMORPG/ResearchArticles/blob/main/conferences/2016-IMSEC/2016-IMSEC-Proceedings-Book.pdf) | [PDF](https://huggingface.co/MonsterMMORPG/ResearchArticles/resolve/main/conferences/2016-IMSEC/2016-IMSEC-Proceedings-Book.pdf) | Proceedings book | IMSEC abstract, printed p. 3704 | No book DOI identified |
@@ -78,6 +81,7 @@ Read the works on **[furkangozukara.com](https://furkangozukara.com/)**, watch t
 
 Every work has its own page with the abstract, ready citations and the PDF.
 
+- [Kurumsal Belgeler İçin Bilgi Erişimiyle Desteklenen Üretim Sistemleri](https://furkangozukara.com/research/retrieval-augmented-generation-systems-enterprise-documents/)
 - [Local Generative AI Hardware, VRAM Compatibility & Cloud GPU Architecture Matrix (2026)](https://furkangozukara.com/research/local-generative-ai-hardware-vram-compatibility-matrix-technical-note/)
 - [RTX 5090 vs RTX 4090 vs RTX 3090 Ti: Measured Local Generative AI Speeds (2026)](https://furkangozukara.com/research/rtx-5090-4090-3090-ti-local-generative-ai-speeds-technical-note/)
 - [Üretken Görsel Modellerin Kişiselleştirilmesinde Yeniden Üretilebilirlik ve Değerlendirme](https://furkangozukara.com/research/reproducibility-evaluation-personalizing-generative-visual-models/)
@@ -120,7 +124,9 @@ The DOI bibliography was checked on **October 26, 2026** against original PDF te
 
 The book was re-checked on **December 14, 2026** against the final [publisher PDF](https://panel.bidgecongress.org/uploads/books/book_2247_20261030111601.pdf), which has the final cover and states ISBN 978-625-5057-86-0. Pages 3-306 are identical to the October 28 copy, so the chapter number, pagination, and extracted chapter are unchanged; no book/chapter DOI is printed in the PDF.
 
-- **11 publisher/proceedings DOIs** were matched to Crossref records; **2 thesis repository DOIs** were confirmed against ResearchGate publication records and registered DOI handles. ResearchGate identifiers label deposited theses, and the original institutions remain listed below.
+On **December 29, 2026**, the Vizetek Yayıncılık chapter (*Kurumsal Belgeler İçin Bilgi Erişimiyle Desteklenen Üretim Sistemleri*, Chapter 15 in *İnovatif Yazılım Teknolojileri ve Yapay Zekâ Uygulamaları*, E-ISBN 978-625-382-728-1, published December 25, 2026) and its parent book were verified against Crossref, the DOI Handle registry, the chapter PDF (21 pages, printed pp. 307-327; Crossref and LibraryTürk list pp. 307-328), and the [LibraryTürk book catalog record](https://www.libraryturk.com/kitap-detaylari-inovatif-yazilim-teknolojileri-ve-yapay-zek-uygulamalari?v=9786253827281). Both the chapter DOI and the book DOI are registered in Crossref.
+
+- **13 publisher/proceedings DOIs** were matched to Crossref records; **2 thesis repository DOIs** were confirmed against ResearchGate publication records and registered DOI handles. ResearchGate identifiers label deposited theses, and the original institutions remain listed below.
 - **ECCrawler:** no DOI identified in its PDF, [publisher archive](https://www.iaset.us/index.php/archives/international-journals/international-journal-of-computer-science-and-engineering?page=12), [ResearchGate publication record](https://www.researchgate.net/publication/338691823_FOCUSED_WEB_CRAWLER_DEVELOPMENT_CHALLENGES_ECCRAWLER), or the registry searches. This is an unresolved identifier, not proof that one can never be assigned.
 - **Bishkek conference paper:** the registered DOI belongs to the proceedings book. No separate paper DOI was found. The IMSEC presentation links to its related journal special-issue article, whose DOI is listed separately.
 - **Bilingual journal titles:** the document-vector and best-product-query papers are registered under their Turkish titles; their English PDF titles are retained in the index with the matching registered titles below.
@@ -198,6 +204,29 @@ Conference and event records are grouped by event so related papers, proceedings
 - [Participation certificate](https://huggingface.co/MonsterMMORPG/ResearchArticles/resolve/main/conferences/2016-IMSEC/2016-IMSEC-Certificate-Furkan-Gozukara-Best-Product-Queries.jpg)
 
 ## Detailed Timeline
+
+<a id="2026-enterprise-rag"></a>
+
+### 2026 - [Kurumsal Belgeler İçin Bilgi Erişimiyle Desteklenen Üretim Sistemleri](https://huggingface.co/MonsterMMORPG/ResearchArticles/resolve/main/Kurumsal_Belgeler_Icin_Bilgi_Erisimiyle_Desteklenen_Uretim_Sistemleri_Furkan_Gozukara_2026.pdf)
+
+**Type:** Book chapter (Chapter 15)  
+**Author:** Furkan Gözükara  
+**English title:** Retrieval-Augmented Generation Systems for Enterprise Documents  
+**Book:** *İnovatif Yazılım Teknolojileri ve Yapay Zekâ Uygulamaları*  
+**Editor:** Prof. Dr. Eyyüp Gülbandılar  
+**Publisher / publication date:** Vizetek Yayıncılık, 1st Edition, December 25, 2026  
+**E-ISBN:** 978-625-382-728-1  
+**Chapter DOI:** [10.54637/vizetek.9786253827281.15](https://doi.org/10.54637/vizetek.9786253827281.15)  
+**Book DOI:** [10.54637/vizetek.9786253827281](https://doi.org/10.54637/vizetek.9786253827281)  
+**Pages:** Printed pages 307-327 (21 pages; Crossref and LibraryTürk list pp. 307-328)  
+**Language:** Turkish  
+**Focus:** Retrieval-augmented generation (RAG), large language models, enterprise information retrieval, document versioning, access control, citation grounding, and software evaluation
+
+This chapter examines enterprise question-answering systems built with retrieval-augmented generation (RAG) across document processing, retrieval, context construction, citation grounding, evaluation, and operational auditing. It compares lexical and dense retrieval, reciprocal rank fusion, reranking, and long-context usage; uses a remote-access policy case study to illustrate how document versioning, temporal scope, and access permissions govern valid answers; and presents a multi-axis evaluation framework separating retrieval quality, claim-level source support, abstention, authorization violations, and operational cost.
+
+- [Individual chapter PDF (21 pages)](https://huggingface.co/MonsterMMORPG/ResearchArticles/resolve/main/Kurumsal_Belgeler_Icin_Bilgi_Erisimiyle_Desteklenen_Uretim_Sistemleri_Furkan_Gozukara_2026.pdf)
+- [LibraryTürk book publication record (screenshot)](https://huggingface.co/MonsterMMORPG/ResearchArticles/resolve/main/Inovatif_Yazilim_Teknolojileri_ve_Yapay_Zeka_Uygulamalari_2026_LibraryTurk_Book_Record.png)
+- [Publisher catalog page (LibraryTürk)](https://www.libraryturk.com/kitap-detaylari-inovatif-yazilim-teknolojileri-ve-yapay-zek-uygulamalari?v=9786253827281)
 
 <a id="2026-generative-visual-models"></a>
 
